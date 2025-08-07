@@ -24,9 +24,9 @@ function ClockMain({isMore, setIsMore}) {
                             <h2 className="lg:text-[20px] md:text-[17px] sm:text-[15px] tracking-[4px]">GOOD {clockData.greet.toUpperCase()},  IT'S CURRENTLY</h2>
                         </div>
 
-                        <div className="current_time w-full flex flex-row items-center gap-[30px]">
+                        <div className="current_time w-full flex flex-row items-center gap-[10px] md:gap-[30px]">
                             <h1 className="time-now lg:text-[180px] md:text-[150px] text-[100px] font-[800]">{clockData.currentTime}</h1>
-                            <h2 className="time-period text-[50px]">{clockData.period}</h2>
+                            <h2 className="time-period text-[25px] md:text-[50px]">{clockData.period}</h2>
                         </div>
 
                         <h2 className="time_zone font-[700] lg:text-[30px] md:text-[25px] text-[20px] tracking-[3px]" >IN {clockData.region} {clockData.zip_code}</h2>

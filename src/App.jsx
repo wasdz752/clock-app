@@ -31,10 +31,10 @@ function App() {
   useEffect(() => {
     isMore ? scrollToBottom() : scrollToTop()
   }, [isMore])
-  
+
   if (isLoading) {
         return (
-            <div className="clock-app h-auto flex flex-col">
+            <div className="clock-app h-auto flex flex-col overflow-x-hidden">
               <div className="loader-alert">
                   <div className="loader-inner w-full flex flex-col items-center">
                       <h2 className="text-white bg-black font-[800] text-[2rem] mt-[30px] inline-block px-5 py-3">Loading</h2>
@@ -47,7 +47,7 @@ function App() {
   }
   
   return (
-    <div className="clock-app h-auto flex flex-col overflow-y-hidden">
+    <div className="clock-app h-auto flex flex-col overflow-y-hidden overflow-x-hidden">
       <ClockMain isMore={isMore} setIsMore={setIsMore} />
 
       <ClockBottom isMore={isMore}/>
